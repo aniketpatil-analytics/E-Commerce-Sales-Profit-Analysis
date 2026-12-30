@@ -33,6 +33,10 @@ The project contains three datasets:
 - Indore was the top-performing city with ₹79,069 in sales.
 - Printers generated the highest sub-category sales.
 - Electronics exceeded its sales target by ₹36,267.
+  
+## Power BI Dashboard Preview
+
+![E-Commerce Dashboard](Ecommerce_Dashboard.png.png)
 
 ## Project Files
 - `Ecommerce_Sales_Analysis.pbix` – Power BI dashboard
